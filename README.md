@@ -39,7 +39,7 @@ The skill triggers on design-review requests and is also available as `/apple-de
 
 Install with `npx skills add dickwu/apple-design-skill -a cursor`, or clone the repository into
 your project and keep its `.cursorrules` next to your own rules. Then ask Cursor:
-*"Review this screen against Apple's HIG"*.
+_"Review this screen against Apple's HIG"_.
 
 ### Codex
 
@@ -79,16 +79,16 @@ files before giving feedback.
 
 Ask your agent things like:
 
-- *"Review my Flutter app's home screen against Apple's guidelines"*
-- *"Audit this Tauri app for accessibility"*
-- *"Does this settings screen follow macOS conventions?"*
-- *"Is my Flutter app ready for iPhone Duo's two displays?"*
-- *"This looks generic. Give it a point of view without breaking iOS patterns"*
-- *"How do I do Liquid Glass in React Native?"*
-- *"Check this app icon"*
-- *"Audit this repo for anything App Review would reject in our Apple Pay checkout"*
-- *"Is this onboarding flow asking for permissions the right way?"*
-- *"Give this utility a classic Mac OS look without breaking accessibility"*
+- _"Review my Flutter app's home screen against Apple's guidelines"_
+- _"Audit this Tauri app for accessibility"_
+- _"Does this settings screen follow macOS conventions?"_
+- _"Is my Flutter app ready for iPhone Duo's two displays?"_
+- _"This looks generic. Give it a point of view without breaking iOS patterns"_
+- _"How do I do Liquid Glass in React Native?"_
+- _"Check this app icon"_
+- _"Audit this repo for anything App Review would reject in our Apple Pay checkout"_
+- _"Is this onboarding flow asking for permissions the right way?"_
+- _"Give this utility a classic Mac OS look without breaking accessibility"_
 
 ## What a review covers
 
@@ -161,15 +161,15 @@ apple-design-skill/
         └── ...
 ```
 
-| Section | Files | Includes |
-| --- | --- | --- |
-| Getting started | 6 | Design principles; designing for iOS, iPadOS, macOS, iPhone Duo, and games |
-| Foundations | 16 | Accessibility, color, typography, layout, materials, dark mode, icons, SF Symbols, images, motion, branding, privacy, inclusion, right to left, writing, app icons |
-| Patterns | 24 | Onboarding, launching, loading, feedback, modality, searching, settings, notifications, accounts, data entry, undo, sharing, files, charts, audio, video, haptics, printing, multitasking, full screen, help, drag and drop, ratings, live viewing |
-| Components | 57 | Buttons, menus, the menu bar, toolbars, tab bars, sidebars, split views, sheets, alerts, action sheets, popovers, panels, windows, lists and tables, collections, text fields, pickers, toggles, sliders, steppers, segmented controls, search fields, progress indicators, gauges, labels, charts, widgets, notifications, Live Activities, controls, status bars, and more |
-| Inputs | 7 | Gestures, keyboards, pointing devices, focus and selection, game controls, Apple Pencil, gyroscope and accelerometer |
-| Technologies | 13 | Apple Pay, Apple In-App Purchase, Sign in with Apple, Siri, Maps, augmented reality, machine learning, generative AI, iCloud, AirPlay, NFC, App Clips, VoiceOver |
-| Curated | 1 | Liquid Glass |
+| Section         | Files | Includes                                                                                                                                                                                                                                                                                                                                                                     |
+| --------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Getting started | 6     | Design principles; designing for iOS, iPadOS, macOS, iPhone Duo, and games                                                                                                                                                                                                                                                                                                   |
+| Foundations     | 16    | Accessibility, color, typography, layout, materials, dark mode, icons, SF Symbols, images, motion, branding, privacy, inclusion, right to left, writing, app icons                                                                                                                                                                                                           |
+| Patterns        | 24    | Onboarding, launching, loading, feedback, modality, searching, settings, notifications, accounts, data entry, undo, sharing, files, charts, audio, video, haptics, printing, multitasking, full screen, help, drag and drop, ratings, live viewing                                                                                                                           |
+| Components      | 57    | Buttons, menus, the menu bar, toolbars, tab bars, sidebars, split views, sheets, alerts, action sheets, popovers, panels, windows, lists and tables, collections, text fields, pickers, toggles, sliders, steppers, segmented controls, search fields, progress indicators, gauges, labels, charts, widgets, notifications, Live Activities, controls, status bars, and more |
+| Inputs          | 7     | Gestures, keyboards, pointing devices, focus and selection, game controls, Apple Pencil, gyroscope and accelerometer                                                                                                                                                                                                                                                         |
+| Technologies    | 13    | Apple Pay, Apple In-App Purchase, Sign in with Apple, Siri, Maps, augmented reality, machine learning, generative AI, iCloud, AirPlay, NFC, App Clips, VoiceOver                                                                                                                                                                                                             |
+| Curated         | 1     | Liquid Glass                                                                                                                                                                                                                                                                                                                                                                 |
 
 Each generated page keeps Apple's wording, headings, tables, notes, and change log, links to its
 source, relabels platform headings by device class (phone, tablet, mobile, desktop), and omits
